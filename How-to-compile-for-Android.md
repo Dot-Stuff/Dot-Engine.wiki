@@ -1,6 +1,6 @@
 # Installing Instructions
 1. Install [Android Studio](https://developer.android.com/studio)
-2. Install [NDK r15c](https://github.com/android/ndk/wiki/Unsupported-Downloads) and unzip
+2. Install [NDK r15c or r21e](https://github.com/android/ndk/wiki/Unsupported-Downloads) and unzip
 3. Install [JDK](https://www.oracle.com/java/technologies/downloads/#java8-windows)
 2. Enable `Android 4.4 (KitKat)` in **Appearance & Behavior -> System Settings -> Android SDK**
 3. Enable **Android SDK Build-Tools & Android SDK Platform-Tools** in the `SDK Tools` tab
